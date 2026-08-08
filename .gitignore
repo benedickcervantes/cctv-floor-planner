@@ -1,0 +1,10 @@
+# Dependencies installed only for local tooling if needed.
+# Production on Vercel is static: public/ only — no Node runtime required.
+node_modules/
+.vercel
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+*.log

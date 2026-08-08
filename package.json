@@ -1,0 +1,16 @@
+{
+  "name": "cctv-floor-plan",
+  "version": "1.0.0",
+  "description": "CCTV floor planner — static UI for placing cameras, FOV, multi-page plans, and PDF export",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "build": "node -e \"console.log('Static site — public/ only, no build step')\""
+  },
+  "keywords": ["cctv", "floor-plan"],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {}
+}
